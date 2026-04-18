@@ -1,0 +1,3 @@
+module NetworkSDK {
+    header "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/include/NetworkSDK-Swift.h"
+}

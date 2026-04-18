@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BAFFC1B22F92375600730A7C /* NetworkSDK in Frameworks */ = {isa = PBXBuildFile; productRef = BAFFC1B12F92375600730A7C /* NetworkSDK */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		BAFFB5022F92245E00730A7C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,12 +31,14 @@
 		BAFFB4F42F92245D00730A7C /* sdkassignment.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = sdkassignment.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BAFFB5012F92245E00730A7C /* sdkassignmentTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = sdkassignmentTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BAFFB50B2F92245E00730A7C /* sdkassignmentUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = sdkassignmentUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BAFFC1AF2F92370B00730A7C /* NetworkSDK */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = NetworkSDK; sourceTree = "<group>"; };
+		BAFFC7F62F923E9200730A7C /* sdkassignment-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "sdkassignment-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		BAFFB4F62F92245D00730A7C /* sdkassignment */ = {
+		BAFFB4F62F92245D00730A7C /* sdkassignmentApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = sdkassignment;
+			path = sdkassignmentApp;
 			sourceTree = "<group>";
 		};
 		BAFFB5042F92245E00730A7C /* sdkassignmentTests */ = {
@@ -52,6 +58,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BAFFC1B22F92375600730A7C /* NetworkSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,9 +82,12 @@
 		BAFFB4EB2F92245D00730A7C = {
 			isa = PBXGroup;
 			children = (
-				BAFFB4F62F92245D00730A7C /* sdkassignment */,
+				BAFFC7F62F923E9200730A7C /* sdkassignment-Info.plist */,
+				BAFFC1AF2F92370B00730A7C /* NetworkSDK */,
+				BAFFB4F62F92245D00730A7C /* sdkassignmentApp */,
 				BAFFB5042F92245E00730A7C /* sdkassignmentTests */,
 				BAFFB50E2F92245E00730A7C /* sdkassignmentUITests */,
+				BAFFC1B02F92375600730A7C /* Frameworks */,
 				BAFFB4F52F92245D00730A7C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +100,13 @@
 				BAFFB50B2F92245E00730A7C /* sdkassignmentUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		BAFFC1B02F92375600730A7C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -108,10 +125,11 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				BAFFB4F62F92245D00730A7C /* sdkassignment */,
+				BAFFB4F62F92245D00730A7C /* sdkassignmentApp */,
 			);
 			name = sdkassignment;
 			packageProductDependencies = (
+				BAFFC1B12F92375600730A7C /* NetworkSDK */,
 			);
 			productName = sdkassignment;
 			productReference = BAFFB4F42F92245D00730A7C /* sdkassignment.app */;
@@ -394,6 +412,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "sdkassignment-Info.plist";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -404,6 +423,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
@@ -436,6 +456,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "sdkassignment-Info.plist";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -446,6 +467,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
@@ -605,6 +627,13 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BAFFC1B12F92375600730A7C /* NetworkSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NetworkSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BAFFB4EC2F92245D00730A7C /* Project object */;
 }

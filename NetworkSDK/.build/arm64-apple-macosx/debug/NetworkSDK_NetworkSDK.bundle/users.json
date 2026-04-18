@@ -1,0 +1,30 @@
+[
+    {
+        "id": "user_abc",
+        "username": "john_doe",
+        "full_name": "John Doe",
+        "avatar_url": "https://api.dicebear.com/7.x/avataaars/svg?seed=John",
+        "password": "password123"
+    },
+    {
+        "id": "user_xyz",
+        "username": "jane_smith",
+        "full_name": "Jane Smith",
+        "avatar_url": "https://api.dicebear.com/7.x/avataaars/svg?seed=Jane",
+        "password": "mypassword"
+    },
+    {
+        "id": "user_123",
+        "username": "jesica_p",
+        "full_name": "jesica",
+        "avatar_url": "https://api.dicebear.com/7.x/avataaars/svg?seed=Asmita",
+        "password": "securepassword"
+    },
+    {
+        "id": "user_1234",
+        "username": "admin",
+        "full_name": "admin",
+        "avatar_url": "https://api.dicebear.com/7.x/avataaars/svg?seed=Asmita",
+        "password": "1234"
+    }
+]

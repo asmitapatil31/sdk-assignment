@@ -1,0 +1,1188 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.xctest/Contents/MacOS/NetworkSDKPackageTests",
+      "packagePath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK",
+      "productName" : "NetworkSDKPackageTests"
+    }
+  ],
+  "copyCommands" : {
+    "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK_NetworkSDK.bundle/messages.json" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Resources/messages.json"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK_NetworkSDK.bundle/messages.json"
+        }
+      ]
+    },
+    "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK_NetworkSDK.bundle/users.json" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Resources/users.json"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK_NetworkSDK.bundle/users.json"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.NetworkSDK-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/sources",
+      "importPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/NetworkSDK.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/Protocol/NetworkSDKProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/SDKConfiguration.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Endpoints/AuthEndpoint.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Endpoints/MessageEndpoint.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Errors/SDKError.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/MockRepository/MockFactoryProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Request/LoginRequest.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Request/SendMessageRequest.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/AuthResponse.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/Message.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/User.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Interceptors/AuthInterceptor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Interceptors/LoggingInterceptor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/JSONLoader.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/NetworkClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/Endpoint.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/HTTPMethod.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/NetworkClientProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/RequestInterceptorProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/AuthRepository.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/MessageRepository.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/Protocols/AuthRepositoryProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/Protocols/MessageRepositoryProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Security/KeychainManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/TokenStore/TokenStoreProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<NetworkSDK-arm64-apple-macosx26.0-debug.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NetworkSDK",
+      "moduleOutputPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules/NetworkSDK.swiftmodule",
+      "objects" : [
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkSDK.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkSDKProtocol.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/SDKConfiguration.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthEndpoint.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MessageEndpoint.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/SDKError.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MockFactoryProtocol.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/LoginRequest.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/SendMessageRequest.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthResponse.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/Message.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/User.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthInterceptor.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/LoggingInterceptor.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/JSONLoader.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkClient.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/Endpoint.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/HTTPMethod.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkClientProtocol.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/RequestInterceptorProtocol.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthRepository.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MessageRepository.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthRepositoryProtocol.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MessageRepositoryProtocol.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/KeychainManager.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/TokenStoreProtocol.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.15",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/include/NetworkSDK-Swift.h",
+        "-color-diagnostics",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "networksdk"
+      ],
+      "outputFileMapPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkSDK.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkSDKProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/SDKConfiguration.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthEndpoint.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MessageEndpoint.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/SDKError.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MockFactoryProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/LoginRequest.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/SendMessageRequest.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthResponse.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/Message.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/User.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthInterceptor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/LoggingInterceptor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/JSONLoader.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/Endpoint.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/HTTPMethod.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkClientProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/RequestInterceptorProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthRepository.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MessageRepository.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthRepositoryProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MessageRepositoryProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/KeychainManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/TokenStoreProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules/NetworkSDK.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/NetworkSDK.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/Protocol/NetworkSDKProtocol.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/SDKConfiguration.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Endpoints/AuthEndpoint.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Endpoints/MessageEndpoint.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Errors/SDKError.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/MockRepository/MockFactoryProtocol.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Request/LoginRequest.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Request/SendMessageRequest.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/AuthResponse.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/Message.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/User.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Interceptors/AuthInterceptor.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Interceptors/LoggingInterceptor.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/JSONLoader.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/NetworkClient.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/Endpoint.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/HTTPMethod.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/NetworkClientProtocol.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/RequestInterceptorProtocol.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/AuthRepository.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/MessageRepository.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/Protocols/AuthRepositoryProtocol.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/Protocols/MessageRepositoryProtocol.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Security/KeychainManager.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/TokenStore/TokenStoreProtocol.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NetworkSDKPackageTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/sources",
+      "importPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules/NetworkSDKTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NetworkSDKPackageTests",
+      "moduleOutputPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules/NetworkSDKPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.15",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/include/NetworkSDKPackageTests-Swift.h",
+        "-color-diagnostics",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "networksdk"
+      ],
+      "outputFileMapPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules/NetworkSDKPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.NetworkSDKTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/sources",
+      "importPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Tests/NetworkSDKTests/AllTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Tests/NetworkSDKTests/Mocks.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules/NetworkSDK.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "NetworkSDKTests",
+      "moduleOutputPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules/NetworkSDKTests.swiftmodule",
+      "objects" : [
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/AllTests.swift.o",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/Mocks.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-color-diagnostics",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "networksdk"
+      ],
+      "outputFileMapPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/AllTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/Mocks.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules/NetworkSDKTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Tests/NetworkSDKTests/AllTests.swift",
+        "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Tests/NetworkSDKTests/Mocks.swift"
+      ],
+      "tempsPath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "NetworkSDK" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "NetworkSDK",
+      "-package-name",
+      "networksdk",
+      "-c",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/NetworkSDK.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/Protocol/NetworkSDKProtocol.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/SDKConfiguration.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Endpoints/AuthEndpoint.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Endpoints/MessageEndpoint.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Errors/SDKError.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/MockRepository/MockFactoryProtocol.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Request/LoginRequest.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Request/SendMessageRequest.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/AuthResponse.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/Message.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/User.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Interceptors/AuthInterceptor.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Interceptors/LoggingInterceptor.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/JSONLoader.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/NetworkClient.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/Endpoint.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/HTTPMethod.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/NetworkClientProtocol.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/RequestInterceptorProtocol.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/AuthRepository.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/MessageRepository.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/Protocols/AuthRepositoryProtocol.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/Protocols/MessageRepositoryProtocol.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Security/KeychainManager.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/TokenStore/TokenStoreProtocol.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.15",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/include/NetworkSDK-Swift.h",
+      "-color-diagnostics",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "networksdk",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "NetworkSDKPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "NetworkSDKPackageTests",
+      "-package-name",
+      "networksdk",
+      "-c",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.15",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/include/NetworkSDKPackageTests-Swift.h",
+      "-color-diagnostics",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "networksdk",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "NetworkSDKTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "NetworkSDKTests",
+      "-package-name",
+      "networksdk",
+      "-c",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Tests/NetworkSDKTests/AllTests.swift",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Tests/NetworkSDKTests/Mocks.swift",
+      "-I",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-color-diagnostics",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "networksdk",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "NetworkSDK" : [
+
+    ],
+    "NetworkSDKPackageTests" : [
+      "NetworkSDKTests",
+      "NetworkSDK"
+    ],
+    "NetworkSDKTests" : [
+      "NetworkSDK"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/NetworkSDK.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/Protocol/NetworkSDKProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Core/SDKConfiguration.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Endpoints/AuthEndpoint.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Endpoints/MessageEndpoint.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Errors/SDKError.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/MockRepository/MockFactoryProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Request/LoginRequest.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Request/SendMessageRequest.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/AuthResponse.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/Message.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Models/Response/User.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Interceptors/AuthInterceptor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Interceptors/LoggingInterceptor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/JSONLoader.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/NetworkClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/Endpoint.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/HTTPMethod.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/NetworkClientProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Networking/Protocols/RequestInterceptorProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/AuthRepository.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/MessageRepository.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/Protocols/AuthRepositoryProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Repositories/Protocols/MessageRepositoryProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/Security/KeychainManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Sources/NetworkSDK/TokenStore/TokenStoreProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/sources"
+    },
+    "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/sources"
+    },
+    "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthEndpoint.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthInterceptor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthRepository.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthRepositoryProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/AuthResponse.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/Endpoint.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/HTTPMethod.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/JSONLoader.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/KeychainManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/LoggingInterceptor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/LoginRequest.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/Message.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MessageEndpoint.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MessageRepository.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MessageRepositoryProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/MockFactoryProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkClientProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkSDK.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/NetworkSDKProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/RequestInterceptorProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/SDKConfiguration.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/SDKError.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/SendMessageRequest.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/TokenStoreProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/User.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDK.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/AllTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/Mocks.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Tests/NetworkSDKTests/AllTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Tests/NetworkSDKTests/Mocks.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/sources"
+    },
+    "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

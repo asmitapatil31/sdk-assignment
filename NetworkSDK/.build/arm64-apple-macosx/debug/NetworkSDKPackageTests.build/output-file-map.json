@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/master.swiftdeps"
+  },
+  "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/runner.d",
+    "object": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKPackageTests.build/runner.dia"
+  }
+}

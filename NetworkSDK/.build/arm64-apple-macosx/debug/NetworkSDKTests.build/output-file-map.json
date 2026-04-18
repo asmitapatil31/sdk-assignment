@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/master.swiftdeps"
+  },
+  "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Tests/NetworkSDKTests/AllTests.swift": {
+    "dependencies": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/AllTests.d",
+    "object": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/AllTests.swift.o",
+    "swiftmodule": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/AllTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/AllTests.swiftdeps",
+    "diagnostics": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/AllTests.dia"
+  },
+  "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/Tests/NetworkSDKTests/Mocks.swift": {
+    "dependencies": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/Mocks.d",
+    "object": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/Mocks.swift.o",
+    "swiftmodule": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/Mocks~partial.swiftmodule",
+    "swift-dependencies": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/Mocks.swiftdeps",
+    "diagnostics": "/Users/asmitapatil/Downloads/sdkassignment/NetworkSDK/.build/arm64-apple-macosx/debug/NetworkSDKTests.build/Mocks.dia"
+  }
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "to": "divaj_rout",
+        "isSender": false,
+        "message": "Hi....Good Morning",
+        "attachment_url": null,
+        "timestamp": "2024-04-16T10:00:00Z"
+    },
+    {
+        "id": "2",
+        "to": "divaj_rout",
+        "isSender": false,
+        "message": "How are you...?",
+        "attachment_url": "https://example.com/attachment.png",
+        "timestamp": "2024-04-16T10:05:00Z"
+    },
+    {
+        "id": "3",
+        "to": "divaj_rout",
+        "isSender": false,
+        "message": "Have a nice day!",
+        "attachment_url": null,
+        "timestamp": "2024-04-16T10:10:00Z"
+    }
+]
